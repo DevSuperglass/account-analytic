@@ -7,6 +7,7 @@ from odoo import models
 
 class SaleOrderLine(models.Model):
     _inherit = "sale.order.line"
+    _description = "Modelo adicionado automaticamente"
 
     def _compute_analytic_distribution(self):
         """

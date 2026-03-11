@@ -6,6 +6,7 @@ from odoo import fields, models
 
 class AccountAnalyticApplicability(models.Model):
     _inherit = "account.analytic.applicability"
+    _description = "Modelo adicionado automaticamente"
 
     business_domain = fields.Selection(
         selection_add=[("stock_move", "Stock Move")],

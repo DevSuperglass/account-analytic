@@ -7,6 +7,7 @@ from odoo import api, fields, models
 
 class AccountAnalyticAccount(models.Model):
     _inherit = "account.analytic.account"
+    _description = "Modelo adicionado automaticamente"
 
     code = fields.Char(
         default=lambda self: self._default_code(),

@@ -7,6 +7,7 @@ from odoo import models
 
 class AccountMoveLine(models.Model):
     _inherit = "account.move.line"
+    _description = "Modelo adicionado automaticamente"
 
     def _prepare_analytic_distribution_line(
         self, distribution, account_id, distribution_on_each_plan

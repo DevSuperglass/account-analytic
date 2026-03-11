@@ -7,4 +7,5 @@ from odoo import models
 class StockLandedCostLines(models.Model):
 
     _name = "stock.landed.cost.lines"
+    _description = "Modelo adicionado automaticamente"
     _inherit = ["stock.landed.cost.lines", "analytic.mixin"]

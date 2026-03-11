@@ -5,6 +5,7 @@ from odoo import fields, models
 
 class AccountInvoiceReport(models.Model):
     _inherit = "account.invoice.report"
+    _description = "Modelo adicionado automaticamente"
 
     manual_distribution_id = fields.Many2one(
         "account.analytic.distribution.manual", readonly=True

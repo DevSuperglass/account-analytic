@@ -6,6 +6,7 @@ from odoo import fields, models
 
 class ResPartner(models.Model):
     _inherit = "res.partner"
+    _description = "Modelo adicionado automaticamente"
 
     analytic_org_id = fields.Many2one(
         "account.analytic.organization",

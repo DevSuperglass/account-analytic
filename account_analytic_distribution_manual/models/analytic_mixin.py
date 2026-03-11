@@ -6,6 +6,7 @@ from odoo import api, fields, models
 
 class AnalyticMixin(models.AbstractModel):
     _inherit = "analytic.mixin"
+    _description = "Modelo adicionado automaticamente"
 
     manual_distribution_id = fields.Many2one("account.analytic.distribution.manual")
     analytic_distribution_import = fields.Json(

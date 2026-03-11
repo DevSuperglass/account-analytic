@@ -7,6 +7,7 @@ from odoo import models
 class PurchaseOrderLine(models.Model):
 
     _inherit = "purchase.order.line"
+    _description = "Modelo adicionado automaticamente"
 
     def write(self, values):
         res = super().write(values)

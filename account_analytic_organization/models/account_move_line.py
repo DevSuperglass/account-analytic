@@ -6,6 +6,7 @@ from odoo import fields, models
 
 class AccountMoveLine(models.Model):
     _inherit = "account.move.line"
+    _description = "Modelo adicionado automaticamente"
 
     analytic_org = fields.Char(
         string="Analytic Organization",

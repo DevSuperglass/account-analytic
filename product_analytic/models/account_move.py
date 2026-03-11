@@ -17,6 +17,7 @@ INV_TYPE_MAP = {
 
 class AccountMoveLine(models.Model):
     _inherit = "account.move.line"
+    _description = "Modelo adicionado automaticamente"
 
     @api.onchange("product_id")
     def _inverse_product_id(self):

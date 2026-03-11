@@ -4,6 +4,7 @@ from odoo.tools import frozendict
 
 class AccountMoveLine(models.Model):
     _inherit = "account.move.line"
+    _description = "Modelo adicionado automaticamente"
 
     analytic_tag_ids = fields.Many2many(
         comodel_name="account.analytic.tag",

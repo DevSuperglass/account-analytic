@@ -7,6 +7,7 @@ from odoo import api, fields, models
 
 class PurchaseOrder(models.Model):
     _name = "purchase.order"
+    _description = "Modelo adicionado automaticamente"
     _inherit = ["purchase.order", "analytic.mixin"]
 
     analytic_distribution = fields.Json(

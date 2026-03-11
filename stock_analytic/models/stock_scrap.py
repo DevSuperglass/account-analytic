@@ -5,6 +5,7 @@ from odoo import models
 
 class StockScrap(models.Model):
     _name = "stock.scrap"
+    _description = "Modelo adicionado automaticamente"
     _inherit = ["stock.scrap", "analytic.mixin"]
 
     def _prepare_move_values(self):

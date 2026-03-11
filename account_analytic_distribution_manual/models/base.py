@@ -10,6 +10,7 @@ from odoo.tools.misc import frozendict
 
 class AnalyticMixin(models.AbstractModel):
     _inherit = "base"
+    _description = "Modelo adicionado automaticamente"
 
     @api.model
     def get_view(self, view_id=None, view_type="form", **options):

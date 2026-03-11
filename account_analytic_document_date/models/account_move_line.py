@@ -5,6 +5,7 @@ from odoo import models
 
 class AccountMoveLine(models.Model):
     _inherit = "account.move.line"
+    _description = "Modelo adicionado automaticamente"
 
     def _prepare_analytic_lines(self):
         vals = super()._prepare_analytic_lines()

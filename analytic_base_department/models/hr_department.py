@@ -6,6 +6,7 @@ from odoo import fields, models
 
 class Department(models.Model):
     _inherit = "hr.department"
+    _description = "Modelo adicionado automaticamente"
 
     analytic_account_ids = fields.One2many(
         string="Analytic Accounts",

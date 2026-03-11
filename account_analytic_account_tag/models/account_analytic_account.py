@@ -6,6 +6,7 @@ from odoo import fields, models
 
 class AccountAnalyticAccount(models.Model):
     _inherit = ["account.analytic.account"]
+    _description = "Modelo adicionado automaticamente"
 
     tag_ids = fields.Many2many(
         "account.analytic.tag",

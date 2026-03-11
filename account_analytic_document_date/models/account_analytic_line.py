@@ -5,5 +5,6 @@ from odoo import fields, models
 
 class AccountAnalyticLine(models.Model):
     _inherit = "account.analytic.line"
+    _description = "Modelo adicionado automaticamente"
 
     document_date = fields.Date()

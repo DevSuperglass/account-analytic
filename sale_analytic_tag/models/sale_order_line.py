@@ -5,6 +5,7 @@ from odoo import fields, models
 
 class SaleOrderLine(models.Model):
     _inherit = "sale.order.line"
+    _description = "Modelo adicionado automaticamente"
 
     analytic_tag_ids = fields.Many2many(
         comodel_name="account.analytic.tag",
