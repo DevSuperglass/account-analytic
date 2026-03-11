@@ -6,7 +6,7 @@ from odoo import api, models
 
 class PurchaseOrderLine(models.Model):
     _inherit = "purchase.order.line"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo purchase.order.line"
 
     def _compute_analytic_distribution(self):
         """

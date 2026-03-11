@@ -5,7 +5,7 @@ from odoo import models
 
 class PosSession(models.Model):
     _inherit = "pos.session"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo pos.session"
 
     def _validate_session(
         self,

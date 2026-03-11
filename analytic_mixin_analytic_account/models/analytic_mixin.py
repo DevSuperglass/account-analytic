@@ -6,7 +6,7 @@ from odoo import Command, api, fields, models
 
 class AnalyticMixin(models.AbstractModel):
     _inherit = "analytic.mixin"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo analytic.mixin"
 
     analytic_account_ids = fields.Many2many(
         "account.analytic.account",

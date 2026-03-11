@@ -11,7 +11,7 @@ from odoo import api, fields, models
 
 class StockMove(models.Model):
     _name = "stock.move"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Modelo principal para stock.move"
     _inherit = ["stock.move", "analytic.mixin"]
 
     analytic_distribution = fields.Json(
@@ -91,7 +91,7 @@ class StockMove(models.Model):
 
 class StockMoveLine(models.Model):
     _name = "stock.move.line"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Modelo principal para stock.move.line"
     _inherit = ["stock.move.line", "analytic.mixin"]
 
     @api.model

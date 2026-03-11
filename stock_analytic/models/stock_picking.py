@@ -6,7 +6,7 @@ from odoo import models
 
 class StockPicking(models.Model):
     _inherit = "stock.picking"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo stock.picking"
 
     def button_validate(self):
         self = self.with_context(validate_analytic=True)

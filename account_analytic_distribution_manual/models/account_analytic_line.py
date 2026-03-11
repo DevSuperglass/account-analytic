@@ -5,7 +5,7 @@ from odoo import fields, models
 
 class AccountAnalyticLine(models.Model):
     _inherit = "account.analytic.line"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo account.analytic.line"
 
     manual_distribution_id = fields.Many2one(
         comodel_name="account.analytic.distribution.manual",

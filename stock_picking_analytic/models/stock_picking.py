@@ -6,7 +6,7 @@ from odoo import api, fields, models
 
 class StockPicking(models.Model):
     _name = "stock.picking"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Modelo principal para stock.picking"
     _inherit = ["stock.picking", "analytic.mixin"]
 
     original_analytic_distribution = fields.Json(

@@ -5,7 +5,7 @@ from odoo import fields, models
 
 class AccountAnalyticDistributionModel(models.Model):
     _inherit = "account.analytic.distribution.model"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo account.analytic.distribution.model"
 
     pos_config_id = fields.Many2one(
         comodel_name="pos.config",

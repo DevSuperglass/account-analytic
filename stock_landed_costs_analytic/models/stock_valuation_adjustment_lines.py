@@ -7,7 +7,7 @@ from odoo import models
 class StockValuationAdjustmentLines(models.Model):
 
     _name = "stock.valuation.adjustment.lines"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Modelo principal para stock.valuation.adjustment.lines"
     _inherit = ["stock.valuation.adjustment.lines", "analytic.mixin"]
 
     def _create_account_move_line(

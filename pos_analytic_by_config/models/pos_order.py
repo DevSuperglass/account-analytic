@@ -6,7 +6,7 @@ from odoo import models
 
 class PosOrder(models.Model):
     _inherit = "pos.order"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo pos.order"
 
     def _generate_pos_order_invoice(self):
         self = self.with_context(pos_config_id=self.config_id.id)

@@ -5,7 +5,7 @@ from odoo import api, models
 
 class AccountMoveLine(models.Model):
     _inherit = "account.move.line"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo account.move.line"
 
     @api.onchange("analytic_tag_ids")
     def _onchange_analytic_tag_ids(self):

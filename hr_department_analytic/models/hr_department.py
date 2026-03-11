@@ -7,7 +7,7 @@ from odoo import fields, models
 class HrDepartment(models.Model):
 
     _inherit = "hr.department"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo hr.department"
 
     account_analytic_id = fields.Many2one(
         comodel_name="account.analytic.account",

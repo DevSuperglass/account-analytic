@@ -5,7 +5,7 @@ from odoo import Command, models
 
 class AccountAnalyticLine(models.Model):
     _inherit = "account.analytic.line"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo account.analytic.line"
 
     def _timesheet_preprocess(self, vals):
         res = super()._timesheet_preprocess(vals)

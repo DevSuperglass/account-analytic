@@ -3,7 +3,7 @@ from odoo import fields, models
 
 class AccountAnalyticLine(models.Model):
     _inherit = "account.analytic.line"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo account.analytic.line"
 
     tag_ids = fields.Many2many(
         "account.analytic.tag",

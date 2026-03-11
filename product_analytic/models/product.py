@@ -8,7 +8,7 @@ from odoo import fields, models
 
 class ProductTemplate(models.Model):
     _inherit = "product.template"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo product.template"
 
     income_analytic_account_id = fields.Many2one(
         "account.analytic.account",

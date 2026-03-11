@@ -7,7 +7,7 @@ from odoo import api, fields, models
 
 class AccountAnalytic(models.Model):
     _inherit = "account.analytic.account"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo account.analytic.account"
 
     root_analytic_account_id = fields.Many2one(
         "account.analytic.account",

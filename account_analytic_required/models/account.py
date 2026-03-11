@@ -8,7 +8,7 @@ from odoo import _, api, exceptions, fields, models
 
 class AccountAccount(models.Model):
     _inherit = "account.account"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo account.account"
 
     analytic_policy = fields.Selection(
         selection=[
@@ -39,7 +39,7 @@ class AccountAccount(models.Model):
 
 class AccountMove(models.Model):
     _inherit = "account.move"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo account.move"
 
     def _post(self, soft=True):
         res = super()._post(soft=soft)
@@ -49,7 +49,7 @@ class AccountMove(models.Model):
 
 class AccountMoveLine(models.Model):
     _inherit = "account.move.line"
-    _description = "Modelo adicionado automaticamente"
+    _description = "Extensão do modelo account.move.line"
 
     def _check_analytic_required_msg(self):
         self.ensure_one()
