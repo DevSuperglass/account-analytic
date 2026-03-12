@@ -5,7 +5,7 @@ from odoo import models
 
 class StockScrap(models.Model):
     _name = "stock.scrap"
-    _description = "Modelo principal para stock.scrap"
+    _description = "Gerenciamento de Stock Scrap (Account-Analytic)"
     _inherit = ["stock.scrap", "analytic.mixin"]
 
     def _prepare_move_values(self):

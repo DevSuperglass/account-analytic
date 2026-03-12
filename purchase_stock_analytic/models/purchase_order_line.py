@@ -7,7 +7,7 @@ from odoo import models
 class PurchaseOrderLine(models.Model):
 
     _inherit = "purchase.order.line"
-    _description = "Extensão do modelo purchase.order.line"
+    _description = "Extensão de Purchase Order Line (Account-Analytic)"
 
     def write(self, values):
         res = super().write(values)

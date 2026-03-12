@@ -5,7 +5,7 @@ from odoo import fields, models
 
 class SaleOrderLine(models.Model):
     _inherit = "sale.order.line"
-    _description = "Extensão do modelo sale.order.line"
+    _description = "Extensão de Sale Order Line (Account-Analytic)"
 
     analytic_tag_ids = fields.Many2many(
         comodel_name="account.analytic.tag",

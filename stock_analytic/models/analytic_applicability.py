@@ -6,7 +6,7 @@ from odoo import fields, models
 
 class AccountAnalyticApplicability(models.Model):
     _inherit = "account.analytic.applicability"
-    _description = "Extensão do modelo account.analytic.applicability"
+    _description = "Extensão de Account Analytic Applicability (Account-Analytic)"
 
     business_domain = fields.Selection(
         selection_add=[("stock_move", "Stock Move")],

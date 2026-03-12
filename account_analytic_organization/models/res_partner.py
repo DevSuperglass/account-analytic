@@ -6,7 +6,7 @@ from odoo import fields, models
 
 class ResPartner(models.Model):
     _inherit = "res.partner"
-    _description = "Extensão do modelo res.partner"
+    _description = "Extensão de Res Partner (Account-Analytic)"
 
     analytic_org_id = fields.Many2one(
         "account.analytic.organization",

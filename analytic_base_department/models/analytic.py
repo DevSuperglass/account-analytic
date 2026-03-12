@@ -8,7 +8,7 @@ class AnalyticAccount(models.Model):
     """Add Department in analytic account."""
 
     _inherit = "account.analytic.account"
-    _description = "Extensão do modelo account.analytic.account"
+    _description = "Extensão de Account Analytic Account (Account-Analytic)"
 
     department_id = fields.Many2one(string="Department", comodel_name="hr.department")
 
@@ -17,7 +17,7 @@ class AnalyticLine(models.Model):
     """Add Department and Account Department in analytic line."""
 
     _inherit = "account.analytic.line"
-    _description = "Extensão do modelo account.analytic.line"
+    _description = "Extensão de Account Analytic Line (Account-Analytic)"
 
     @api.model
     def _default_department(self):

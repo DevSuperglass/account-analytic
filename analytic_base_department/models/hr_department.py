@@ -6,7 +6,7 @@ from odoo import fields, models
 
 class Department(models.Model):
     _inherit = "hr.department"
-    _description = "Extensão do modelo hr.department"
+    _description = "Extensão de HR Department (Account-Analytic)"
 
     analytic_account_ids = fields.One2many(
         string="Analytic Accounts",

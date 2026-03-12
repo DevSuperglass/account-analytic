@@ -5,7 +5,7 @@ from odoo import api, fields, models
 
 class AccountAnalyticTag(models.Model):
     _name = "account.analytic.tag"
-    _description = "Modelo principal para account.analytic.tag"
+    _description = "Gerenciamento de Account Analytic Tag (Account-Analytic)"
     _inherit = ["account.analytic.tag", "analytic.mixin"]
 
     active_analytic_distribution = fields.Boolean(string="Analytic Distribution")

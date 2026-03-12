@@ -6,7 +6,7 @@ from odoo import fields, models
 
 class AccountMoveLine(models.Model):
     _inherit = "account.move.line"
-    _description = "Extensão do modelo account.move.line"
+    _description = "Extensão de Account Move Line (Account-Analytic)"
 
     analytic_org = fields.Char(
         string="Analytic Organization",

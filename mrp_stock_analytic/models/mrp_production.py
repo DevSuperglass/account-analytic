@@ -7,7 +7,7 @@ from odoo import fields, models
 
 class MrpProduction(models.Model):
     _name = "mrp.production"
-    _description = "Modelo principal para mrp.production"
+    _description = "Gerenciamento de Mrp Production (Account-Analytic)"
     _inherit = ["mrp.production", "analytic.mixin"]
 
     analytic_distribution = fields.Json(

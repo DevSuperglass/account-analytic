@@ -4,7 +4,7 @@ from odoo.tools import frozendict
 
 class AccountMoveLine(models.Model):
     _inherit = "account.move.line"
-    _description = "Extensão do modelo account.move.line"
+    _description = "Extensão de Account Move Line (Account-Analytic)"
 
     analytic_tag_ids = fields.Many2many(
         comodel_name="account.analytic.tag",

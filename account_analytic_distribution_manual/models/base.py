@@ -10,7 +10,7 @@ from odoo.tools.misc import frozendict
 
 class AnalyticMixin(models.AbstractModel):
     _inherit = "base"
-    _description = "Extensão do modelo base"
+    _description = "Extensão de Base (Account-Analytic)"
 
     @api.model
     def get_view(self, view_id=None, view_type="form", **options):

@@ -5,7 +5,7 @@ from odoo import api, fields, models
 
 class AccountMove(models.Model):
     _inherit = "account.move"
-    _description = "Extensão do modelo account.move"
+    _description = "Extensão de Account Move (Account-Analytic)"
 
     analytic_document_date = fields.Date()
 

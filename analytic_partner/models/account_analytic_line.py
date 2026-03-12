@@ -6,7 +6,7 @@ from odoo import fields, models
 
 class AccountAnalyticLine(models.Model):
     _inherit = "account.analytic.line"
-    _description = "Extensão do modelo account.analytic.line"
+    _description = "Extensão de Account Analytic Line (Account-Analytic)"
 
     other_partner_id = fields.Many2one(
         comodel_name="res.partner",
