@@ -5,6 +5,7 @@ from odoo import fields, models
 
 class ProjectTask(models.Model):
     _inherit = "project.task"
+    _description = "Extensão de Project Task (Account-Analytic)"
 
     analytic_tag_ids = fields.Many2many(
         comodel_name="account.analytic.tag",

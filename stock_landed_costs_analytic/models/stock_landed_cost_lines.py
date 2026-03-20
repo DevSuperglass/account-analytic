@@ -7,4 +7,5 @@ from odoo import models
 class StockLandedCostLines(models.Model):
 
     _name = "stock.landed.cost.lines"
+    _description = "Gerenciamento de Stock Landed Cost Lines (Account-Analytic)"
     _inherit = ["stock.landed.cost.lines", "analytic.mixin"]

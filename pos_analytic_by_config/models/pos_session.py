@@ -5,6 +5,7 @@ from odoo import models
 
 class PosSession(models.Model):
     _inherit = "pos.session"
+    _description = "Extensão de Pos Session (Account-Analytic)"
 
     def _validate_session(
         self,

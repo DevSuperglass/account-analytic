@@ -13,6 +13,7 @@ from odoo.exceptions import UserError
 
 class AccountAnalyticAccount(models.Model):
     _inherit = "account.analytic.account"
+    _description = "Extensão de Account Analytic Account (Account-Analytic)"
     _parent_name = "parent_id"
     _parent_store = True
     _order = "complete_name"

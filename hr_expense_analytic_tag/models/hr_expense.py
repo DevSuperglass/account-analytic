@@ -5,6 +5,7 @@ from odoo import Command, fields, models
 
 class HrExpense(models.Model):
     _inherit = "hr.expense"
+    _description = "Extensão de HR Expense (Account-Analytic)"
 
     analytic_tag_ids = fields.Many2many(
         comodel_name="account.analytic.tag",
@@ -21,6 +22,7 @@ class HrExpense(models.Model):
 
 class HrExpenseSheet(models.Model):
     _inherit = "hr.expense.sheet"
+    _description = "Extensão de HR Expense Sheet (Account-Analytic)"
 
     def _prepare_payment_vals(self):
         vals = super()._prepare_payment_vals()

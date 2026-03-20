@@ -5,6 +5,7 @@ from odoo import models
 
 class AccountMoveLine(models.Model):
     _inherit = "account.move.line"
+    _description = "Extensão de Account Move Line (Account-Analytic)"
 
     def _prepare_analytic_lines(self):
         vals = super()._prepare_analytic_lines()
